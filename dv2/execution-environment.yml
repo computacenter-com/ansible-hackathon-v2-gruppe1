@@ -1,0 +1,21 @@
+---
+version: 3
+
+images:
+  base_image:
+    name: registry.redhat.io/ansible-automation-platform-27/de-minimal-rhel9:latest
+
+dependencies:
+  galaxy: requirements.yml
+  python: requirements.txt
+
+  python_interpreter:
+    package_system: python3.12
+    python_path: /usr/bin/python3.12
+
+  exclude:
+    all_from_collections:
+      - ansible.eda
+
+options:
+  package_manager_path: /usr/bin/microdnf
