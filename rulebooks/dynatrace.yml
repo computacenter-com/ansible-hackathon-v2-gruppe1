@@ -11,8 +11,8 @@
     - name: API Endpoint not available
       condition: event.payload.eventData["event.name"] is match ("User action duration degradation")
       action:
-        #run_job_template:
-        #  name: "Fix High CPU Usage"
-        #  organization: "Default"
-        run_playbook: 
-          name: playbooks/fix_high_cpu_usage.yml
+        run_job_template:
+          name: "Fix High CPU Usage"
+          organization: "Default"
+        #run_playbook: 
+        #  name: playbooks/fix_high_cpu_usage.yml
