@@ -14,5 +14,5 @@
         run_job_template:
           name: "Fix High CPU Usage"
           organization: "Default"
-        run_playbook: 
-          name: playbooks/fix_high_cpu_usage.yml
+        #run_playbook: 
+        #  name: playbooks/fix_high_cpu_usage.yml
