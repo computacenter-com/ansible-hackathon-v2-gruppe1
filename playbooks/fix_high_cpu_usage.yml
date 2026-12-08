@@ -12,7 +12,7 @@
           Content-Type: "application/json"
         body_format: json
         body:
-          enabled: true
+          enabled: false
         status_code: 200
       register: feature_flag_response
 
