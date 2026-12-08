@@ -9,7 +9,7 @@
 
   rules:
     - name: API Endpoint not available
-      condition: event.payload.eventData["event.name"] is match ("User action duration degradation")
+      condition: event.payload.eventData["problem_name"] is match ("User action duration degradation")
       action:
         run_job_template:
           name: "Fix High CPU Usage"
