@@ -1,5 +1,5 @@
 ---
-- name: Listen for events on dt_webhook
+- name: Listen for events on dt_esa_api
   hosts: all
   sources:
     - dynatrace.event_driven_ansible.dt_esa_api:
