@@ -1,0 +1,21 @@
+---
+- name: Enable Dynatrace feature flag
+  hosts: localhost
+  gather_facts: false
+
+  tasks:
+    - name: Enable credit_card_memory_leak feature flag
+      ansible.builtin.uri:
+        url: "https://easytrade.02d53579-4ec2-478f-8c24-1ca4d600b095.dynatrace.training/feature-flag-service/v1/flags/credit_card_memory_leak"
+        method: PUT
+        headers:
+          Content-Type: "application/json"
+        body_format: json
+        body:
+          enabled: true
+        status_code: 200
+      register: feature_flag_response
+
+    - name: Show response
+      ansible.builtin.debug:
+        var: feature_flag_response.json
